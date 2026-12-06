@@ -1,0 +1,7 @@
+rules:
+  archived-uses:
+    ignore:
+    # pre-commit/mirrors-prettier is archived, but is still the way to run
+    # Prettier from pre-commit without Node in the Pre-Commit job. Replace it
+    # when there is a maintained hook, and drop this exemption.
+    - .pre-commit-config.yaml
