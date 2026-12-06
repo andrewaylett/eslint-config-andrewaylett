@@ -1,15 +1,22 @@
 name: CI
 on: [push]
+
+permissions: {}
+
 jobs:
   build:
     name: Build, lint, and test on Node ${{ matrix.node }}
     runs-on: ubuntu-latest
+    permissions:
+      contents: read
     strategy:
       matrix:
         # Supported LTS and current
         node: ['22.x', '24.x', '26.x']
     steps:
     - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+      with:
+        persist-credentials: false
     - name: Use Node.js ${{ matrix.node }}
       uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7
       with:
@@ -20,8 +27,12 @@ jobs:
   pre-commit:
     name: Pre-Commit
     runs-on: ubuntu-latest
+    permissions:
+      contents: read
     steps:
     - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+      with:
+        persist-credentials: false
     - uses: andrewaylett/pre-commit-action@ce2aa76b2450ea1ee04d1c479198b2d49bf8cecc # v4
       env:
         SKIP: npm-dedupe,npm-lint
