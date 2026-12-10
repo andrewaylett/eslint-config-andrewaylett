@@ -22,6 +22,6 @@ jobs:
     runs-on: ubuntu-latest
     steps:
     - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
-    - uses: andrewaylett/pre-commit-action@5ed2169be91470d023853079ad4679b7853a877c # v4
+    - uses: andrewaylett/pre-commit-action@94faee61eb391e9cdce3358d6326d68ce4ee8161 # v4
       env:
         SKIP: npm-dedupe,npm-lint
