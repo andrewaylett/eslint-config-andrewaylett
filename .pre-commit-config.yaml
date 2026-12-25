@@ -38,10 +38,6 @@ repos:
     - json
     - yaml
     - ts
-- repo: https://github.com/jdx/jactionlint
-  rev: v1.8.2
-  hooks:
-  - id: jactionlint
 - repo: https://github.com/google/yamlfmt
   rev: v0.21.0
   hooks:
