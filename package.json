@@ -65,7 +65,7 @@
     "semver": "7.8.6",
     "test-in-build": "0.2.0",
     "tsx": "4.23.16",
-    "typescript": "6.0.3",
+    "typescript": "7.1.2",
     "typescript-eslint": "8.77.0"
   },
   "peerDependencies": {
