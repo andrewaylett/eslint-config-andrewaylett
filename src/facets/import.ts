@@ -2,9 +2,7 @@ import importPlugin from 'eslint-plugin-import';
 
 import { merge } from '../merge.js';
 
-import type { Linter } from 'eslint';
-
-export const importRules: Linter.Config = merge('import', [
+export const importRules = merge('import', [
     importPlugin.flatConfigs.recommended,
     {
         rules: {
@@ -59,7 +57,7 @@ export const importRules: Linter.Config = merge('import', [
     },
 ]);
 
-export const importTsRules: Linter.Config = merge('import-typescript', [
+export const importTsRules = merge('import-typescript', [
     importPlugin.flatConfigs.typescript,
     {
         rules: {
