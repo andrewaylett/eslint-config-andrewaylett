@@ -2,7 +2,7 @@
 # See https://pre-commit.com/hooks.html for more hooks
 repos:
 - repo: https://github.com/pre-commit/pre-commit-hooks
-  rev: v6.0.0
+  rev: 3e8a8703264a2f4a69428a0aa4dcb512790b2c8c # frozen: v6.0.0
   hooks:
   - id: trailing-whitespace
     exclude: \.snap$
@@ -21,7 +21,7 @@ repos:
   - id: check-xml
   - id: forbid-submodules
 - repo: https://github.com/editorconfig-checker/editorconfig-checker.python
-  rev: 3.11.1
+  rev: e8b4e28241a9ae8296ba6e4a491b5da4eda73283 # frozen: 3.11.1
   hooks:
   - id: editorconfig-checker
     exclude_types:
@@ -30,7 +30,7 @@ repos:
     - markdown
     exclude: LICENSE
 - repo: https://github.com/pre-commit/mirrors-prettier
-  rev: v3.1.0
+  rev: ffb6a759a979008c0e6dff86e39f4745a2d9eac4 # frozen: v3.1.0
   hooks:
   - id: prettier
     exclude_types:
@@ -39,11 +39,11 @@ repos:
     - yaml
     - ts
 - repo: https://github.com/google/yamlfmt
-  rev: v0.21.0
+  rev: 21ca5323a9c87ee37a434e0ca908efc0a89daa07 # frozen: v0.21.0
   hooks:
   - id: yamlfmt
 - repo: https://github.com/andrewaylett/pre-commit-hooks
-  rev: v0.10.0
+  rev: 0f5a0b68dc8249b78a95931538a2ce0b9d623b5a # frozen: v0.10.0
   hooks:
   - id: init-hooks
 - repo: local
@@ -61,18 +61,18 @@ repos:
     entry: npm run lint:fix
     pass_filenames: false
 - repo: https://github.com/python-jsonschema/check-jsonschema
-  rev: 0.40.0
+  rev: 5cd68003238a7d47422b94d96a5fa492667cc92c # frozen: 0.40.0
   hooks:
   - id: check-github-workflows
   - id: check-renovate
 - repo: https://github.com/renovatebot/pre-commit-hooks
-  rev: 45.61.0
+  rev: 8f6d5c995ad68b0df4817042de8afa9ffed6a7e5 # frozen: 45.61.0
   hooks:
   - id: renovate-config-validator
     args:
     - --strict
 - repo: https://github.com/zizmorcore/zizmor-pre-commit
-  rev: v1.33.1
+  rev: a8821fe59d8acea05adef9c37bbe982230518200 # frozen: v1.34.0
   hooks:
   - id: zizmor
     args:
